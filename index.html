@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cronograma BIM Integrado - SENAI LEM</title>
+    <meta name="description" content="Relatório interativo do cronograma BIM integrado para o projeto SENAI Luís Eduardo Magalhães">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Hero Section -->
+    <header class="hero" id="hero">
+        <div class="container">
+            <div class="hero-content">
+                <span class="hero-badge">📅 Proposta de Cronograma BIM Integrado</span>
+                <h1 class="hero-title">SENAI <span class="highlight">Luís Eduardo Magalhães</span></h1>
+                <p class="hero-subtitle">Equipe madura em BIM com fluxo de trabalho colaborativo (OpenBIM ou Revit Server/BIM 360)</p>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-card">
+                    <span class="stat-number">8-9</span>
+                    <span class="stat-label">Meses de Projeto</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number">3</span>
+                    <span class="stat-label">Fases Principais</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number">~4.500</span>
+                    <span class="stat-label">m² de Área</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number">4</span>
+                    <span class="stat-label">Riscos Mapeados</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Timeline Section -->
+    <section class="section timeline-section" id="timeline">
+        <div class="container">
+            <h2 class="section-title">🏗️ Cronograma das Fases</h2>
+            <p class="section-subtitle">Visualização temporal do projeto de Janeiro a Setembro de 2026</p>
+            
+            <div class="timeline-container">
+                <div class="timeline-header">
+                    <div class="timeline-months" id="timeline-months"></div>
+                </div>
+                <div class="timeline-body" id="timeline-body"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Phases Detail Section -->
+    <section class="section phases-section" id="phases">
+        <div class="container">
+            <h2 class="section-title">📋 Detalhamento das Fases</h2>
+            <p class="section-subtitle">Clique nos cards para expandir os detalhes e entregáveis</p>
+            
+            <div class="phases-grid" id="phases-grid"></div>
+        </div>
+    </section>
+
+    <!-- Risk Matrix Section -->
+    <section class="section risks-section" id="risks">
+        <div class="container">
+            <h2 class="section-title">⚠️ Matriz de Riscos e Impactos</h2>
+            <p class="section-subtitle">Projetos BIM não atrasam por falta de desenho, atrasam por <strong>falta de decisão</strong> ou <strong>falha de processo</strong></p>
+            
+            <div class="risks-grid" id="risks-grid"></div>
+        </div>
+    </section>
+
+    <!-- Effort Chart Section -->
+    <section class="section effort-section" id="effort">
+        <div class="container">
+            <h2 class="section-title">📊 Esforço das Equipes por Mês</h2>
+            <p class="section-subtitle">Distribuição percentual de trabalho entre Arquitetura, Estrutura e Instalações (MEP)</p>
+            
+            <div class="effort-legend">
+                <div class="legend-item">
+                    <span class="legend-color" style="background: var(--color-arq)"></span>
+                    <span>Arquitetura</span>
+                </div>
+                <div class="legend-item">
+                    <span class="legend-color" style="background: var(--color-est)"></span>
+                    <span>Estrutura</span>
+                </div>
+                <div class="legend-item">
+                    <span class="legend-color" style="background: var(--color-mep)"></span>
+                    <span>Instalações (MEP)</span>
+                </div>
+            </div>
+            
+            <div class="effort-chart" id="effort-chart"></div>
+        </div>
+    </section>
+
+    <!-- Deliverables Section -->
+    <section class="section deliverables-section" id="deliverables">
+        <div class="container">
+            <h2 class="section-title">📦 Entregáveis por Fase</h2>
+            <p class="section-subtitle">Detalhamento de modelagem e documentação por disciplina</p>
+            
+            <div class="deliverables-filters">
+                <button class="filter-btn active" data-filter="all">Todas as Fases</button>
+                <button class="filter-btn" data-filter="anteprojeto">Anteprojeto</button>
+                <button class="filter-btn" data-filter="basico">Projeto Básico</button>
+                <button class="filter-btn" data-filter="executivo">Projeto Executivo</button>
+            </div>
+            
+            <div class="deliverables-container" id="deliverables-container"></div>
+        </div>
+    </section>
+
+    <!-- Workflow Section -->
+    <section class="section workflow-section" id="workflow">
+        <div class="container">
+            <h2 class="section-title">💡 Análise do Arquiteto</h2>
+            <div class="insight-card">
+                <p>O prazo de <strong>8 meses</strong> para compatibilizar e detalhar ~4.500m² de obra escolar/industrial é exequível, mas <strong>apertado para um padrão BIM de excelência</strong> se a coordenação não for rígida.</p>
+                <p class="highlight-text">O segredo será as primeiras 4 semanas de janeiro: se a estrutura e a arquitetura "casarem" bem, o resto flui.</p>
+            </div>
+            
+            <div class="workflow-info">
+                <h3>🔄 Ciclos de Troca de Arquivos</h3>
+                <p>Ciclos <strong>quinzenais obrigatórios</strong>. Toda sexta-feira sim, sexta-feira não, todos (Arq, Est, MEP) devem subir seu modelo atualizado para a nuvem. Na segunda-feira seguinte, o Coordenador roda o <em>Clash Detection</em> e aponta os erros.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>📅 Proposta de Cronograma BIM Integrado - SENAI Luís Eduardo Magalhães</p>
+            <p class="footer-note">Relatório interativo gerado a partir do documento oficial</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
